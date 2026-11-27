@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/akinloluabdulmuqeet2001-blip)
 [![Upwork](https://img.shields.io/badge/Upwork-Work%20with%20me-14a800?style=for-the-badge&logo=upwork)](https://www.upwork.com/freelancers/~0133da03f6d785d58d)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20directly-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/2348026541251)
 
 </div>
 
@@ -87,6 +88,22 @@ A product concept exploring a focused meeting and productivity experience.
 **Focus areas:** product planning, user flows, productivity UX, application interface design.
 
 ---
+
+## Seven interactive application demos
+
+I have added seven small, working browser-based applications to this repository. They are independent portfolio demos with real interactions and browser-local persistence where appropriate. They are intended to demonstrate implementation skills; they are not represented as paid client deployments or production SaaS products.
+
+| Demo | What it demonstrates | Source |
+|---|---|---|
+| **TaskFlow** | Task creation, completion, priority labels, filtering, progress calculation and local storage | [Open code](./portfolio-demos/taskflow/index.html) |
+| **SpendWise** | Expense entry, category totals, average calculations, category breakdown and transaction deletion | [Open code](./portfolio-demos/spendwise/index.html) |
+| **HabitGrid** | Weekly habit check-ins, completion percentage, add/remove habits and saved state | [Open code](./portfolio-demos/habitgrid/index.html) |
+| **FocusFlow** | Focus and break timer modes, start/pause/reset controls and session tracking | [Open code](./portfolio-demos/focusflow/index.html) |
+| **StockDesk** | Inventory CRUD, search, low-stock alerts, unit totals and inventory valuation | [Open code](./portfolio-demos/stockdesk/index.html) |
+| **RecipeBox** | Recipe search, category filters and saved recipes | [Open code](./portfolio-demos/recipebox/index.html) |
+| **NoteNest** | Create/edit/delete notes, instant search, pinning and local autosave | [Open code](./portfolio-demos/notenest/index.html) |
+
+**Implementation notes:** These demos use HTML, CSS and vanilla JavaScript. Interactive data is stored in the browser's local storage on the device running the demo. No backend, user account, cloud sync or external API is implied. Open each HTML file to inspect the implementation. A hosted live preview can be added after GitHub Pages or another static host is configured.
 
 ## Application development capabilities
 
@@ -190,6 +207,12 @@ If you need an **app developer**, I can help with:
 
 I work with founders, startups, entrepreneurs, and businesses that need practical digital products built around their goals.
 
+## Search visibility, expertise and trust
+
+This profile is organized to help people and search systems understand who I am, what I build, which technologies I use, and where they can inspect examples of my work. It uses clear, descriptive language for **SEO (Search Engine Optimization)**, concise answer-oriented descriptions for **AEO (Answer Engine Optimization)**, and consistent entity and topic context for **GEO (Generative Engine Optimization)**.
+
+The profile also follows the principles commonly discussed under **E-E-A-T** — Experience, Expertise, Authoritativeness and Trustworthiness — through verifiable project repositories, named technologies, practical code examples, clear authorship, and transparent descriptions of demos versus concepts. E-E-A-T is a quality framework, not a guaranteed ranking switch; no profile can guarantee placement in Google, answer engines or AI-generated recommendations.
+
 ## App development keywords
 
 App Developer · Application Developer · Mobile App Developer · Flutter Developer · Flutter App Development · Dart Developer · Cross-Platform App Development · Android App Development · iOS App Development · Web App Developer · Web Application Development · React Developer · Next.js Developer · JavaScript Developer · Frontend Developer · Full-Stack Application Development · AI App Developer · AI Application Development · SaaS Development · MVP Development · Startup App Development · Custom Software Development · Business App Development · Dashboard Development · Admin Panel Development · Marketplace App Development · API Integration · Firebase Developer · Supabase Developer · Node.js Developer · Python Developer · Responsive Web Applications · Product Prototyping · Application UI Development.
@@ -199,6 +222,7 @@ App Developer · Application Developer · Mobile App Developer · Flutter Develo
 Have an app idea, an existing product that needs improvement, or a business process that could work better with custom software? Let's discuss the problem and shape it into a practical application.
 
 - **Upwork:** [Hire me for app development](https://www.upwork.com/freelancers/~0133da03f6d785d58d)
+- **WhatsApp:** [Chat with me directly](https://wa.me/2348026541251)
 - **GitHub:** [Explore my repositories](https://github.com/akinloluabdulmuqeet2001-blip)
 
 ---
