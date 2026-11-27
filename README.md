@@ -1,41 +1,206 @@
-# Hi, I'm Muqeet 👋
+<div align="center">
 
-**AI automation & app developer based in Lagos, Nigeria.**
-I build automation systems, AI voice/chat agents, and web apps for service businesses, working under **Vantage Spark Consulting & Marketing**.
+# Akinlolu Abdulmuqeet
 
-> I help businesses stop losing leads: faster follow-up, booked appointments, and fewer manual tasks.
+### APP DEVELOPER · MOBILE & WEB APPLICATIONS · AI-POWERED PRODUCTS
 
-[![Book a call](https://img.shields.io/badge/Book%20a%20call-Calendly-008C45?style=for-the-badge)](https://calendly.com/akinloluabdulmuqeet-consultant)
+**I design and build useful digital products — from startup MVPs and cross-platform mobile apps to full-stack web applications, AI-powered tools, and business software.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/akinloluabdulmuqeet2001-blip)
+[![Upwork](https://img.shields.io/badge/Upwork-Work%20with%20me-14a800?style=for-the-badge&logo=upwork)](https://www.upwork.com/freelancers/~0133da03f6d785d58d)
+
+</div>
 
 ---
 
-## What I do
+## About me
 
-| Service | What you get |
+I'm **Akinlolu Abdulmuqeet**, an app developer focused on turning ideas and business problems into practical, user-friendly software.
+
+I work across the application development lifecycle: understanding requirements, planning product flows, designing interfaces, building responsive frontends, implementing application logic, connecting APIs and databases, testing user journeys, and preparing projects for deployment.
+
+My interests span **mobile app development, web app development, cross-platform applications, AI application development, SaaS products, startup MVP development, and custom business software**. I care about clean interfaces, maintainable code, useful features, performance, accessibility, and a smooth experience across devices.
+
+I enjoy building products that help people work smarter: productivity tools, marketplaces, AI assistants, customer-facing applications, admin dashboards, workflow tools, and data-driven business platforms.
+
+## What I build
+
+| Application development service | Solutions and capabilities |
 |---|---|
-| **GoHighLevel automation** | CRM setup, pipelines, workflows, A2P registration, booking and follow-up systems |
-| **AI voice & chat agents** | AI receptionists that answer, qualify, and book appointments |
-| **Claude / Claude Code builds** | Custom tools, internal apps, and workflows built with Claude |
-| **App & web development** | Mobile-first apps and websites (React, Vite, Custom HTML in GHL) |
+| **Mobile app development** | Android apps, iOS app development, cross-platform mobile apps, Flutter applications, mobile UI, navigation, forms, local state, API integration |
+| **Web application development** | Responsive web apps, interactive dashboards, portals, admin panels, customer platforms, browser-based tools |
+| **AI app development** | AI-powered applications, AI assistants, intelligent search, document and content tools, AI-enabled user workflows, model/API integrations |
+| **MVP development for startups** | Product prototypes, MVP planning, core feature implementation, validation builds, scalable foundations, launch-ready iterations |
+| **SaaS application development** | Multi-page product interfaces, account experiences, subscription-ready architecture, team workspaces, business productivity tools |
+| **Custom software development** | Internal business tools, operations software, workflow applications, data-entry systems, reporting interfaces |
+| **Marketplace development** | Listing experiences, category browsing, search and filtering, listing details, seller dashboards, order flows |
+| **Dashboard development** | Analytics layouts, KPI cards, tables, filters, charts, status tracking, management interfaces |
+| **Frontend development** | React interfaces, reusable components, responsive layouts, interaction design, form validation, accessibility-minded UI |
+| **Backend and API integration** | Application logic, REST API connections, database integration, authentication-ready flows, data handling |
+| **UI implementation** | Translating product ideas and interface designs into responsive, functional application screens |
+| **Application improvements** | Bug fixing, feature additions, refactoring, responsive fixes, usability improvements, performance-minded cleanup |
 
-## Track record
+## Selected builds and product work
 
-- **2+ years** working with GoHighLevel
-- **80+ systems delivered** across real estate, HVAC, coaching, healthcare, SaaS, and eCommerce
+I use practical projects and prototypes to explore real application patterns, user journeys, and software features. The projects below represent different areas of my development work; demo data and prototype scope are identified honestly.
 
-## Open-source work
+### 1. Marketplace App
+A mobile-first marketplace application concept built with React and Vite.
 
-Practical, reusable material from the systems I build (no client data, ever):
+- Browse and explore product or service listings
+- Filter listings and navigate categories
+- Open detailed listing views
+- Explore a seller dashboard and order experience
+- Responsive interface with a dark-mode-ready visual system
 
-- [**ghl-automation-blueprints**](https://github.com/akinloluabdulmuqeet2001-blip/ghl-automation-blueprints): documented GoHighLevel workflows for speed-to-lead, missed-call text-back, reminders, reviews, and reactivation
-- [**voice-ai-receptionist-kit**](https://github.com/akinloluabdulmuqeet2001-blip/voice-ai-receptionist-kit): prompt templates and a QA checklist for AI voice receptionists
-- [**claude-code-playbook**](https://github.com/akinloluabdulmuqeet2001-blip/claude-code-playbook): how I structure projects, `CLAUDE.md` files, and prompts when building with Claude Code
+**Technologies:** React, Vite, JavaScript, CSS
 
-## Tools I work with
+Repository: [marketplace-app](https://github.com/akinloluabdulmuqeet2001-blip/marketplace-app) *(currently private)*
 
-`GoHighLevel` · `Claude` · `Claude Code` · `Voice AI` · `React` · `Vite` · `JavaScript` · `HTML/CSS` · `Zapier-style integrations` · `APIs & webhooks`
+### 2. Grovole — AI Operating System concept
+An exploration of an AI operating system that can understand user context and support tasks across web, desktop, and mobile experiences.
 
-## Work with me
+**Focus areas:** AI product thinking, assistant workflows, cross-device experiences, context-aware software.
 
-📅 [Book a free consultation](https://calendly.com/akinloluabdulmuqeet-consultant)
-📍 Lagos, Nigeria (working with clients worldwide)
+Repository: [grovole](https://github.com/akinloluabdulmuqeet2001-blip/grovole) *(currently private)*
+
+### 3. ResumeForge AI
+An AI-assisted resume product concept focused on helping users create and improve professional application materials.
+
+**Focus areas:** AI-powered productivity, document workflows, guided user experiences, web product development.
+
+Project: [ResumeForge AI](https://resumeforge-ai.ai.studio)
+
+### 4. TaskFlow — Project Dashboard Demo
+A lightweight project management interface demonstrating task creation, completion states, filtering, progress summaries, and interactive dashboard updates.
+
+**Focus areas:** dashboard UI, JavaScript state, task workflows, responsive frontend development.
+
+### 5. InvoicePilot — Invoice Workspace Demo
+A billing dashboard concept demonstrating invoice records, search, payment status, totals, and basic invoice creation interactions.
+
+**Focus areas:** business software, data tables, calculations, filtering, form input and validation.
+
+### 6. MeetMind — Product concept
+A product concept exploring a focused meeting and productivity experience.
+
+**Focus areas:** product planning, user flows, productivity UX, application interface design.
+
+---
+
+## Application development capabilities
+
+### Mobile and cross-platform
+- Flutter and Dart application development
+- FlutterFlow app prototyping and implementation
+- Cross-platform application interfaces
+- Mobile-first layouts and responsive screen behavior
+- Navigation, forms, input handling, and application state
+- API-connected mobile experiences
+- Firebase and Supabase integration patterns
+
+### Web and frontend
+- React application development
+- Next.js application development
+- JavaScript and modern frontend patterns
+- HTML5 and semantic markup
+- CSS, responsive design, and reusable styling
+- Interactive components and dynamic interfaces
+- Search, filtering, sorting, tables, and dashboards
+- Form validation and user feedback
+- Accessibility-minded interface implementation
+
+### Backend, data, and integrations
+- Node.js application logic
+- Python development
+- REST API integration
+- Firebase services
+- Supabase database and authentication services
+- Data modeling and CRUD workflows
+- Authentication-ready application flows
+- Webhooks and third-party service integration
+
+### AI-enabled software
+- AI-powered web application experiences
+- LLM and AI API integration
+- AI assistants and productivity tools
+- Document and text processing workflows
+- Structured prompts and AI workflow design
+- Human-centered AI product interfaces
+
+### Product engineering practices
+- Requirements breakdown and feature planning
+- MVP scoping and iterative delivery
+- Component-based development
+- Reusable code and clear project structure
+- Debugging and testing user journeys
+- Git and GitHub version control
+- Documentation and setup instructions
+- Deployment preparation and ongoing improvements
+
+## Technology stack
+
+**Languages:** Dart, JavaScript, Python, HTML, CSS
+
+**Mobile:** Flutter, FlutterFlow
+
+**Frontend:** React, Next.js, Vite
+
+**Backend and data:** Node.js, Firebase, Supabase
+
+**AI and integrations:** AI APIs, LLM-powered workflows, REST APIs, webhooks
+
+**Developer workflow:** Git, GitHub, VS Code, Android Studio, browser developer tools, AI-assisted development tools
+
+I select technologies based on the product's requirements, constraints, and intended users rather than forcing every project into the same stack.
+
+## Open-source work and developer resources
+
+I also maintain practical repositories and reusable technical resources:
+
+- [**Claude Code Playbook**](https://github.com/akinloluabdulmuqeet2001-blip/claude-code-playbook) — project context, planning workflows, prompt patterns, code review habits, and practical checklists for building software with AI-assisted developer tools.
+- [**GoHighLevel Automation Blueprints**](https://github.com/akinloluabdulmuqeet2001-blip/ghl-automation-blueprints) — documented workflow patterns for lead follow-up, missed-call recovery, appointment reminders, review requests, and lead reactivation.
+- [**Voice AI Receptionist Kit**](https://github.com/akinloluabdulmuqeet2001-blip/voice-ai-receptionist-kit) — reusable prompt structures, knowledge-base planning, and quality-assurance checklists for voice-agent projects.
+
+These repositories complement my application-development work and demonstrate an interest in practical software workflows, integrations, and reusable developer documentation.
+
+## How I approach a project
+
+1. **Understand the problem** — clarify the users, business goal, requirements, and constraints.
+2. **Plan the product** — map the key screens, user journeys, features, and technical approach.
+3. **Build the core experience** — implement the interface, application logic, and required integrations.
+4. **Test the workflows** — check responsiveness, validation, edge cases, and the main user journeys.
+5. **Prepare for release** — organize the code, document setup, and prepare the app for deployment.
+6. **Improve iteratively** — use feedback to refine features, usability, and reliability.
+
+## What you can hire me for
+
+If you need an **app developer**, I can help with:
+
+- Building a mobile app for Android and iOS
+- Developing a custom web application
+- Creating an AI-powered application or assistant
+- Turning a startup idea into an MVP
+- Developing a business dashboard or admin panel
+- Building a marketplace or customer portal
+- Connecting an app to APIs, Firebase, or Supabase
+- Improving an existing Flutter, React, or web application
+- Adding features, fixing bugs, and improving user experience
+- Creating a prototype to validate a product idea
+
+I work with founders, startups, entrepreneurs, and businesses that need practical digital products built around their goals.
+
+## App development keywords
+
+App Developer · Application Developer · Mobile App Developer · Flutter Developer · Flutter App Development · Dart Developer · Cross-Platform App Development · Android App Development · iOS App Development · Web App Developer · Web Application Development · React Developer · Next.js Developer · JavaScript Developer · Frontend Developer · Full-Stack Application Development · AI App Developer · AI Application Development · SaaS Development · MVP Development · Startup App Development · Custom Software Development · Business App Development · Dashboard Development · Admin Panel Development · Marketplace App Development · API Integration · Firebase Developer · Supabase Developer · Node.js Developer · Python Developer · Responsive Web Applications · Product Prototyping · Application UI Development.
+
+## Let's build something useful
+
+Have an app idea, an existing product that needs improvement, or a business process that could work better with custom software? Let's discuss the problem and shape it into a practical application.
+
+- **Upwork:** [Hire me for app development](https://www.upwork.com/freelancers/~0133da03f6d785d58d)
+- **GitHub:** [Explore my repositories](https://github.com/akinloluabdulmuqeet2001-blip)
+
+---
+
+<sub>Profile maintained by Akinlolu Abdulmuqeet. Project descriptions distinguish product concepts, prototypes, and repositories; features and production status should be verified in each project before use.</sub>
