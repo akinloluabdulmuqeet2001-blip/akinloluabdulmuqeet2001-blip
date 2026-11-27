@@ -228,3 +228,63 @@ Have an app idea, an existing product that needs improvement, or a business proc
 ---
 
 <sub>Profile maintained by Akinlolu Abdulmuqeet. Project descriptions distinguish product concepts, prototypes, and repositories; features and production status should be verified in each project before use.</sub>
+
+---
+
+## Engineering portfolio: code, architecture and quality
+
+This repository is a growing collection of application-development demonstrations. It includes browser-based product prototypes and a React + TypeScript application, with setup notes so developers and prospective clients can inspect how each example works.
+
+### Explore the projects
+
+| Project | What it demonstrates | Stack |
+|---|---|---|
+| [LaunchBoard](./launchboard/) | Product workspace, CRUD operations, search, filters, derived metrics and browser persistence | React, TypeScript, Vite |
+| [TaskFlow](./portfolio-demos/taskflow/index.html) | Task creation, priorities, filters and progress | HTML, CSS, JavaScript |
+| [SpendWise](./portfolio-demos/spendwise/index.html) | Expense records and spending summaries | HTML, CSS, JavaScript |
+| [HabitGrid](./portfolio-demos/habitgrid/index.html) | Habit tracking and weekly progress | HTML, CSS, JavaScript |
+| [FocusFlow](./portfolio-demos/focusflow/index.html) | Focus sessions and timer interactions | HTML, CSS, JavaScript |
+| [StockDesk](./portfolio-demos/stockdesk/index.html) | Inventory records and stock monitoring | HTML, CSS, JavaScript |
+| [RecipeBox](./portfolio-demos/recipebox/index.html) | Searchable and filterable recipe collection | HTML, CSS, JavaScript |
+| [NoteNest](./portfolio-demos/notenest/index.html) | Note creation, editing, search and local persistence | HTML, CSS, JavaScript |
+
+### Engineering practices
+
+- **Frontend engineering:** responsive layouts, reusable UI patterns, semantic markup and accessible controls.
+- **Application logic:** state management, form handling, validation, filtering, search and derived data.
+- **Data handling:** browser storage for local demonstrations; API and database integration where a project explicitly includes it.
+- **TypeScript:** typed application models and strict compiler settings in LaunchBoard.
+- **Build tooling:** Vite-based development and production build setup.
+- **Quality and collaboration:** project-specific setup instructions, contribution guidance, security notes and a GitHub Actions repository-structure check.
+
+### E-E-A-T, AEO, GEO and SEO
+
+This profile is structured to help people, search engines and AI answer systems understand the work accurately:
+
+- **Experience:** inspectable source code and working portfolio demonstrations, with demo scope clearly identified.
+- **Expertise:** specific application-development topics, frameworks, technologies and implementation details.
+- **Authoritativeness:** public repositories, readable documentation and consistent project organization.
+- **Trustworthiness:** transparent project status, honest limitations, no invented client outcomes or unsupported performance claims.
+- **SEO:** descriptive headings, relevant app-development terminology, project-specific documentation and meaningful internal links.
+- **AEO / GEO:** direct descriptions of services, technologies, project capabilities and intended use cases so answer engines can interpret the profile.
+
+These practices improve clarity and discoverability; they do not guarantee search rankings, AI citations or client enquiries.
+
+### Run LaunchBoard locally
+
+```bash
+cd launchboard
+npm install
+npm run dev
+```
+
+For a production build, run `npm run build`. See the [LaunchBoard README](./launchboard/README.md) for implementation notes.
+
+### Repository documentation
+
+- [Portfolio demos](./portfolio-demos/README.md)
+- [Contributing guide](./CONTRIBUTING.md)
+- [Security policy](./SECURITY.md)
+- [LaunchBoard source](./launchboard/)
+
+*Portfolio note: these projects are demonstrations and prototypes. They are provided to show implementation approaches and are not presented as paid client deployments or production services unless explicitly stated.*
