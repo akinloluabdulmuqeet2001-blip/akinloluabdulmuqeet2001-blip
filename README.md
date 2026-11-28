@@ -314,3 +314,22 @@ Then open `http://127.0.0.1:8000/docs` to explore the interactive API documentat
 ## Build and quality checks
 
 A GitHub Actions workflow checks the Python API tests and builds the React + TypeScript LaunchBoard app on pushes and pull requests. A green workflow is evidence that those automated checks passed for that commit; it is not a substitute for security review, manual QA or production monitoring.
+
+
+## Flutter mobile application: Task Studio
+
+The portfolio now includes a cross-platform **Flutter and Dart task manager** with a Material 3 interface, task creation, completion, filtering, deletion, progress summaries and widget tests.
+
+- [Flutter Task Studio source](./mobile-starters/flutter_task_app/)
+- [Flutter app implementation](./mobile-starters/flutter_task_app/lib/main.dart)
+- [Widget tests](./mobile-starters/flutter_task_app/test/widget_test.dart)
+
+Run locally with Flutter installed:
+
+```bash
+cd mobile-starters/flutter_task_app
+flutter pub get
+flutter run
+```
+
+This is a local portfolio starter. Its task data is currently held in memory and resets when the app restarts; it is not presented as a cloud-connected or production application.
