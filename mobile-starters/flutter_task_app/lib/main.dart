@@ -68,35 +68,10 @@ class _TaskHomePageState extends State<TaskHomePage> {
   }
 
   Future<void> _showAddTaskDialog() async {
-    final controller = TextEditingController();
     final title = await showDialog<String>(
       context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: const Text('Add a task'),
-        content: TextField(
-          controller: controller,
-          autofocus: true,
-          maxLength: 100,
-          textCapitalization: TextCapitalization.sentences,
-          decoration: const InputDecoration(
-            hintText: 'What needs to get done?',
-            border: OutlineInputBorder(),
-          ),
-          onSubmitted: (value) => Navigator.pop(dialogContext, value),
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext),
-            child: const Text('Cancel'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(dialogContext, controller.text),
-            child: const Text('Add task'),
-          ),
-        ],
-      ),
+      builder: (_) => const _AddTaskDialog(),
     );
-    controller.dispose();
 
     final cleanTitle = title?.trim() ?? '';
     if (cleanTitle.isEmpty || !mounted) return;
@@ -213,6 +188,52 @@ class _TaskHomePageState extends State<TaskHomePage> {
           ],
         ),
       ),
+    );
+  }
+}
+
+
+class _AddTaskDialog extends StatefulWidget {
+  const _AddTaskDialog();
+
+  @override
+  State<_AddTaskDialog> createState() => _AddTaskDialogState();
+}
+
+class _AddTaskDialogState extends State<_AddTaskDialog> {
+  final TextEditingController _controller = TextEditingController();
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AlertDialog(
+      title: const Text('Add a task'),
+      content: TextField(
+        controller: _controller,
+        autofocus: true,
+        maxLength: 100,
+        textCapitalization: TextCapitalization.sentences,
+        decoration: const InputDecoration(
+          hintText: 'What needs to get done?',
+          border: OutlineInputBorder(),
+        ),
+        onSubmitted: (value) => Navigator.pop(context, value),
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.pop(context),
+          child: const Text('Cancel'),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.pop(context, _controller.text),
+          child: const Text('Add task'),
+        ),
+      ],
     );
   }
 }
