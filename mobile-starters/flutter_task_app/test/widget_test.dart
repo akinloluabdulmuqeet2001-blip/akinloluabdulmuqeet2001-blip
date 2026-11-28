@@ -1,4 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart' show ChoiceChip, TextField;
 import 'package:task_studio/main.dart';
 
 void main() {
