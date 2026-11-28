@@ -5,6 +5,7 @@ on:
     paths:
       - "launchboard/**"
       - "backend-starters/**"
+      - "mobile-starters/**"
       - ".github/workflows/quality.yml"
   pull_request:
     paths:
@@ -42,3 +43,18 @@ jobs:
           node-version: "20"
       - run: npm install
       - run: npm run build
+
+  flutter-app:
+    name: Flutter mobile app checks
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile-starters/flutter_task_app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
