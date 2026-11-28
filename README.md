@@ -288,3 +288,29 @@ For a production build, run `npm run build`. See the [LaunchBoard README](./laun
 - [LaunchBoard source](./launchboard/)
 
 *Portfolio note: these projects are demonstrations and prototypes. They are provided to show implementation approaches and are not presented as paid client deployments or production services unless explicitly stated.*
+
+
+## Backend engineering example: Task API
+
+The portfolio now also includes a runnable **Python REST API** built with FastAPI and SQLite. It demonstrates CRUD endpoints, typed request validation, database persistence, clear HTTP errors, OpenAPI documentation and automated tests.
+
+- [Task API source and setup guide](./backend-starters/fastapi-task-api/)
+- [API implementation](./backend-starters/fastapi-task-api/app/main.py)
+- [Automated tests](./backend-starters/fastapi-task-api/tests/test_main.py)
+- [Portfolio project map](./docs/portfolio-project-map.md)
+- [Application quality checklist](./docs/quality-checklist.md)
+
+Run it locally:
+
+```bash
+cd backend-starters/fastapi-task-api
+python -m venv .venv
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+```
+
+Then open `http://127.0.0.1:8000/docs` to explore the interactive API documentation.
+
+## Build and quality checks
+
+A GitHub Actions workflow checks the Python API tests and builds the React + TypeScript LaunchBoard app on pushes and pull requests. A green workflow is evidence that those automated checks passed for that commit; it is not a substitute for security review, manual QA or production monitoring.
