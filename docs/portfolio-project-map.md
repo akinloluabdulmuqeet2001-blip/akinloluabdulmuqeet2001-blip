@@ -16,3 +16,5 @@ This repository is the profile and portfolio hub. It contains standalone browser
 
 ## Important distinction
 These are self-directed portfolio projects and learning demonstrations. They should not be described as paid client deployments, production SaaS products, or projects with real customer usage unless that status is independently true and documented.
+
+| Task Studio | Flutter, Dart | Cross-platform mobile task manager, Material 3 UI, stateful interactions and widget tests |
