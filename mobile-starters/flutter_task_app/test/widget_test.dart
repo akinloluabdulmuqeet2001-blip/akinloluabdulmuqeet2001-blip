@@ -1,4 +1,3 @@
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:task_studio/main.dart';
 
@@ -8,7 +7,8 @@ void main() {
 
     expect(find.text('Task Studio'), findsOneWidget);
     expect(find.text('Plan the next app feature'), findsOneWidget);
-    expect(find.text('2'), findsOneWidget);
+    expect(find.text('2 tasks to go.'), findsOneWidget);
+    expect(find.text('3'), findsOneWidget);
   });
 
   testWidgets('adds a task from the dialog', (tester) async {
@@ -27,7 +27,7 @@ void main() {
   testWidgets('filters completed tasks', (tester) async {
     await tester.pumpWidget(const TaskStudioApp());
 
-    await tester.tap(find.text('Completed'));
+    await tester.tap(find.widgetWithText(ChoiceChip, 'Completed'));
     await tester.pumpAndSettle();
 
     expect(find.text('Write a short project update'), findsOneWidget);
