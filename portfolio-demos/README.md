@@ -25,3 +25,14 @@ Download or clone this repository, then open any demo's `index.html` file in a m
 - Sample/demo data only; no backend or cloud sync
 
 These are portfolio demonstrations, not claims of paid client deployments or production services.
+
+## Additional engineering projects
+
+The repository also includes:
+
+- [LaunchBoard](../launchboard/README.md) — React + TypeScript product dashboard starter.
+- [Task API](../backend-starters/fastapi-task-api/README.md) — Python + FastAPI + SQLite REST API with automated tests.
+- [Project map](../docs/portfolio-project-map.md) — technologies and capabilities across the portfolio.
+- [Quality checklist](../docs/quality-checklist.md) — a repeatable review guide for application projects.
+
+Each standalone demo now has its own README with its purpose, technical scope, local run instructions and manual review checklist.
